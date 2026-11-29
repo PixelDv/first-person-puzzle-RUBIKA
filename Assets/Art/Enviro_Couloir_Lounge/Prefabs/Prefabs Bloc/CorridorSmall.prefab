@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 3528745661563436782}
   - component: {fileID: 1439745644415018932}
   - component: {fileID: 5925975240601185340}
+  - component: {fileID: 3974244652295179698}
   m_Layer: 0
   m_Name: CorridorSmall
   m_TagString: Untagged
@@ -128,6 +129,27 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 5.4503264, y: 5.689122, z: 0.717758}
   m_Center: {x: 1.8344026, y: 2.800449, z: 4.3743277}
+--- !u!65 &3974244652295179698
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7673202941174453569}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 5.816236, y: 0.10340882, z: 5.9421825}
+  m_Center: {x: 1.8219299, y: 0.0328021, z: 1.7713006}
 --- !u!1001 &1516658078063032432
 PrefabInstance:
   m_ObjectHideFlags: 0
