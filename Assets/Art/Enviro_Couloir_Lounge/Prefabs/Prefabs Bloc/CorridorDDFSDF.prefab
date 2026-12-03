@@ -9,10 +9,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3387744178464106957}
-  - component: {fileID: 5745253153641218381}
-  - component: {fileID: 519004265975209534}
-  - component: {fileID: 2805378549308830631}
-  - component: {fileID: 5193810364437976568}
+  - component: {fileID: 5880941232788521507}
+  - component: {fileID: 841918561753360991}
+  - component: {fileID: 6851725315035245095}
+  - component: {fileID: 3465630129837849852}
   m_Layer: 0
   m_Name: CorridorDDFSDF
   m_TagString: Untagged
@@ -47,7 +47,7 @@ Transform:
   - {fileID: 7035386364796373060}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!65 &5745253153641218381
+--- !u!65 &5880941232788521507
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -66,9 +66,9 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.8917403, y: 1.7145154, z: 0.87008667}
-  m_Center: {x: -5.272253, y: 0.83360016, z: -1.4723339}
---- !u!65 &519004265975209534
+  m_Size: {x: 5.8422003, y: 2.8525329, z: 0.50359607}
+  m_Center: {x: -0.30502045, y: 1.4219248, z: 1.5921985}
+--- !u!65 &841918561753360991
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -87,9 +87,9 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 11.263029, y: 5.720125, z: 1.1082597}
-  m_Center: {x: -0.12991142, y: 2.8364058, z: -2.4574974}
---- !u!65 &2805378549308830631
+  m_Size: {x: 5.7278185, y: 2.8587184, z: 0.51387405}
+  m_Center: {x: -0.2668929, y: 1.4154856, z: -1.0628057}
+--- !u!65 &6851725315035245095
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -108,9 +108,9 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 11.425137, y: 5.546913, z: 1.1299133}
-  m_Center: {x: -0.16479015, y: 2.8364067, z: 2.489976}
---- !u!65 &5193810364437976568
+  m_Size: {x: 0.37517834, y: 0.8138051, z: 0.4165889}
+  m_Center: {x: -2.9025564, y: 0.41583562, z: -0.6268565}
+--- !u!65 &3465630129837849852
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -129,8 +129,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 0.07791352, z: 6.0138426}
-  m_Center: {x: 0, y: 0.01921022, z: 0.028814793}
+  m_Size: {x: 5.729354, y: 0.056611776, z: 3.2467527}
+  m_Center: {x: -0.26687956, y: 0.02482593, z: 0.24205357}
 --- !u!1001 &2103591516495331529
 PrefabInstance:
   m_ObjectHideFlags: 0

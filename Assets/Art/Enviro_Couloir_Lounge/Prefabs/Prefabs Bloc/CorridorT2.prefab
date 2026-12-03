@@ -9,11 +9,11 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4429934430195531108}
-  - component: {fileID: 6849255717592102807}
-  - component: {fileID: 2238834373959291618}
-  - component: {fileID: 8809837867908610374}
-  - component: {fileID: 655324100054908743}
-  - component: {fileID: 4300457493936895620}
+  - component: {fileID: 4142502894318603160}
+  - component: {fileID: 9187456310311856195}
+  - component: {fileID: 2818552920178831242}
+  - component: {fileID: 8398219432702258301}
+  - component: {fileID: 4791106778008546425}
   m_Layer: 0
   m_Name: CorridorT2
   m_TagString: Untagged
@@ -54,7 +54,7 @@ Transform:
   - {fileID: 6527375685739556869}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!65 &6849255717592102807
+--- !u!65 &4142502894318603160
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -73,9 +73,9 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.83123016, y: 5.7044854, z: 6.180502}
-  m_Center: {x: -0.08438492, y: 2.8585536, z: -2.590251}
---- !u!65 &2238834373959291618
+  m_Size: {x: 3.2639008, y: 2.83106, z: 0.5292473}
+  m_Center: {x: 7.006092, y: 1.4241579, z: -1.4939575}
+--- !u!65 &9187456310311856195
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -94,9 +94,9 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 6.463949, y: 5.577906, z: 0.92860794}
-  m_Center: {x: 8.280314, y: 2.795265, z: 0.03569603}
---- !u!65 &8809837867908610374
+  m_Size: {x: 5.9082603, y: 2.8437755, z: 0.6189594}
+  m_Center: {x: 5.671198, y: 1.4178001, z: -4.1069555}
+--- !u!65 &2818552920178831242
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -115,9 +115,9 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 11.602692, y: 5.6622906, z: 1.1265793}
-  m_Center: {x: 5.301346, y: 2.8585544, z: -5.1475067}
---- !u!65 &655324100054908743
+  m_Size: {x: 0.49136734, y: 2.8564916, z: 0.66939163}
+  m_Center: {x: 2.9627552, y: 1.4241579, z: -1.538599}
+--- !u!65 &8398219432702258301
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -136,9 +136,9 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.7930031, y: 1.5790749, z: 0.85232544}
-  m_Center: {x: 10.824568, y: 0.8335161, z: -4.2298164}
---- !u!65 &4300457493936895620
+  m_Size: {x: 0.4112358, y: 0.82198, z: 0.4405117}
+  m_Center: {x: 8.4705715, y: 0.4323337, z: -3.547679}
+--- !u!65 &4791106778008546425
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -157,8 +157,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 11.769228, y: 0.14548397, z: 6.32292}
-  m_Center: {x: 5.384614, y: 0.017802477, z: -2.5368433}
+  m_Size: {x: 6.1371384, y: 0.047014773, z: 3.4159832}
+  m_Center: {x: 5.645767, y: 0.019419223, z: -2.7720213}
 --- !u!1001 &582523119450546122
 PrefabInstance:
   m_ObjectHideFlags: 0

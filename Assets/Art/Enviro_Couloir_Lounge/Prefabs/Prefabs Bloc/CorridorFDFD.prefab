@@ -9,9 +9,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1846681538723981108}
-  - component: {fileID: 5251649365017378841}
-  - component: {fileID: 2280743932412285773}
-  - component: {fileID: 5289275636698557144}
+  - component: {fileID: 6470370735330856785}
+  - component: {fileID: 6962420003125353783}
+  - component: {fileID: 2722281032666405142}
   m_Layer: 0
   m_Name: CorridorFDFD
   m_TagString: Untagged
@@ -45,7 +45,7 @@ Transform:
   - {fileID: 3486252001005530133}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
---- !u!65 &5251649365017378841
+--- !u!65 &6470370735330856785
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -64,9 +64,9 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 11.4750185, y: 5.5795317, z: 1.1052799}
-  m_Center: {x: 5.2375093, y: 2.8424678, z: 0.5263828}
---- !u!65 &2280743932412285773
+  m_Size: {x: 5.698909, y: 2.872991, z: 0.5473671}
+  m_Center: {x: 5.1096525, y: 1.4293883, z: 2.2217162}
+--- !u!65 &6962420003125353783
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -85,9 +85,9 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 11.501336, y: 5.737447, z: 1.105279}
-  m_Center: {x: 5.250667, y: 2.8687859, z: 5.8691697}
---- !u!65 &5289275636698557144
+  m_Size: {x: 5.6989098, y: 2.814976, z: 0.6623745}
+  m_Center: {x: 5.1096544, y: 1.4131528, z: 4.834859}
+--- !u!65 &2722281032666405142
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -106,8 +106,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 11.49294, y: 0.14176345, z: 6.4302974}
-  m_Center: {x: 5.24647, y: 0.023406416, z: 3.1988819}
+  m_Size: {x: 5.8762627, y: 0.04624403, z: 3.3098078}
+  m_Center: {x: 5.19707, y: 0.0170314, z: 3.4860964}
 --- !u!1001 &1603999271848788834
 PrefabInstance:
   m_ObjectHideFlags: 0

@@ -41,13 +41,15 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 950727978890308795}
-  - component: {fileID: 6607690755443820522}
-  - component: {fileID: 4757231224634281436}
-  - component: {fileID: 5202375579134605913}
-  - component: {fileID: 4560845496934219702}
-  - component: {fileID: 1319711681557805214}
-  - component: {fileID: 8020261915553545384}
-  - component: {fileID: 7662359646556464566}
+  - component: {fileID: 8461629530286402000}
+  - component: {fileID: 803421621561093588}
+  - component: {fileID: 2270916636237937821}
+  - component: {fileID: 4105480585992375942}
+  - component: {fileID: 172901251256741129}
+  - component: {fileID: 858340813999904648}
+  - component: {fileID: 7415612270567340485}
+  - component: {fileID: 8426371566949785496}
+  - component: {fileID: 6571962242207704390}
   m_Layer: 0
   m_Name: CorridorStairs
   m_TagString: Untagged
@@ -93,7 +95,7 @@ Transform:
   - {fileID: 2638342364487575889}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!65 &6607690755443820522
+--- !u!65 &8461629530286402000
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -112,9 +114,9 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 10.548872, y: 5.6520147, z: 0.94799805}
-  m_Center: {x: 0.28565025, y: 2.8156934, z: 5.5237007}
---- !u!65 &4757231224634281436
+  m_Size: {x: 5.6661043, y: 2.840358, z: 0.5362873}
+  m_Center: {x: -0.23185587, y: 1.4128731, z: 2.8547277}
+--- !u!65 &803421621561093588
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -133,9 +135,9 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.9455919, y: 1.1632283, z: 1.0544081}
-  m_Center: {x: 0.40807104, y: 0.62570965, z: 4.488786}
---- !u!65 &5202375579134605913
+  m_Size: {x: 0.30443192, y: 2.8403578, z: 3.217124}
+  m_Center: {x: 2.6953278, y: 1.4273643, z: -1.108562}
+--- !u!65 &2270916636237937821
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -154,9 +156,9 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.7007475, y: 1.6257093, z: 0.83677244}
-  m_Center: {x: 5.291327, y: 0.8025397, z: 4.352762}
---- !u!65 &4560845496934219702
+  m_Size: {x: 5.5356855, y: 2.77097, z: 0.49281502}
+  m_Center: {x: -0.16664648, y: 1.4216524, z: -2.5576625}
+--- !u!65 &4105480585992375942
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -175,9 +177,9 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.41960335, y: 5.6248074, z: 6.1144967}
-  m_Center: {x: -5.344036, y: 2.883706, z: -2.4212244}
---- !u!65 &1319711681557805214
+  m_Size: {x: 0.2573557, y: 2.8495588, z: 3.3345368}
+  m_Center: {x: -2.9733167, y: 1.4200928, z: -1.0898656}
+--- !u!65 &172901251256741129
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -196,9 +198,9 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 11.109093, y: 5.7336264, z: 0.68809986}
-  m_Center: {x: 0.14968204, y: 2.856501, z: -5.2745204}
---- !u!65 &8020261915553545384
+  m_Size: {x: 0.49281406, y: 0.5540043, z: 0.48838568}
+  m_Center: {x: 0.55790377, y: 0.3106041, z: 2.4496987}
+--- !u!65 &858340813999904648
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -217,9 +219,9 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.510314, y: 5.6209226, z: 5.7925076}
-  m_Center: {x: 5.658591, y: 2.7768295, z: -2.5768826}
---- !u!65 &7662359646556464566
+  m_Size: {x: 0.36286354, y: 0.808859, z: 0.38675642}
+  m_Center: {x: 2.6361523, y: 0.42210293, z: 2.5206707}
+--- !u!65 &7415612270567340485
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -238,8 +240,50 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 11.82585, y: 0.09784627, z: 11.70125}
-  m_Center: {x: 0, y: 0.019612193, z: 0.16600966}
+  m_Size: {x: 1.2548552, y: 0.57789713, z: 1.2468902}
+  m_Center: {x: -0.08760595, y: 0.33051452, z: -0.8720805}
+--- !u!65 &8426371566949785496
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8321648517497419308}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.0557499, y: 0.76903796, z: 1.0398208}
+  m_Center: {x: -1.8516779, y: 0.4340493, z: -0.19512326}
+--- !u!65 &6571962242207704390
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8321648517497419308}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 5.875656, y: 0.06293523, z: 6.082032}
+  m_Center: {x: -0.24507236, y: 0.008714378, z: 0.19347858}
 --- !u!1001 &32270591586113968
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -559,13 +603,42 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c98e271abbb74fd43be4d9ba96f0a02d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1894824965208981823}
   m_SourcePrefab: {fileID: 100100000, guid: c98e271abbb74fd43be4d9ba96f0a02d, type: 3}
 --- !u!4 &2638342364487575889 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: c98e271abbb74fd43be4d9ba96f0a02d, type: 3}
   m_PrefabInstance: {fileID: 2528770209797902010}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &3447108361233183723 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: c98e271abbb74fd43be4d9ba96f0a02d, type: 3}
+  m_PrefabInstance: {fileID: 2528770209797902010}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1894824965208981823
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3447108361233183723}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.0500001, y: 1.0500001, z: 0.7500001}
+  m_Center: {x: 0.5250003, y: 0.52500004, z: 0.37499994}
 --- !u!1001 &2529941657285999919
 PrefabInstance:
   m_ObjectHideFlags: 0
