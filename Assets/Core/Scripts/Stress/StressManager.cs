@@ -91,6 +91,7 @@ public class StressManager : MonoBehaviour
 
     private float timer = 0f;
     [HideInInspector] public PersistentCoreManager coreManager;
+    [HideInInspector] public bool safe_zone = false;
 
     // ==========================================
     // START FUNCTIONS
@@ -176,11 +177,18 @@ public class StressManager : MonoBehaviour
     {
         // UPDATE STRESS every 1 second
         timer += Time.deltaTime;
-        if (timer >= score_update_timer)
+        if (!safe_zone)
         {
-            timer -= score_update_timer; 
-            stress += (room_activity + shine_score) * room_multiplicator;
-            stress = Mathf.Clamp(stress, 0, 100);
+            if (timer >= score_update_timer)
+            {
+                timer -= score_update_timer; 
+                stress += (room_activity + shine_score) * room_multiplicator;
+                stress = Mathf.Clamp(stress, 0, 100);
+            }
+        }
+        else
+        {
+            stress = Mathf.Clamp(stress - 4, 0, 100); //decrease stress if in safe zone
         }
 
         //TESTING
