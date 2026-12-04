@@ -4,7 +4,8 @@ using UnityEngine;
 
 public class FoostepsPlayer : MonoBehaviour
 {
-    [Serializable]
+    //VARIABLES
+    [Serializable] //Materials & Audio Sources
     public class SurfaceCategory
     {
         public string categoryName;
@@ -28,7 +29,7 @@ public class FoostepsPlayer : MonoBehaviour
         }
     }
 
-    // VARIABLES
+    // VALUES
     [SerializeField] private List<SurfaceCategory> surfaceCategories = new List<SurfaceCategory>();
 
     [SerializeField] private float rayDistance = 0.2f;
@@ -36,6 +37,7 @@ public class FoostepsPlayer : MonoBehaviour
     [SerializeField] private AudioSource audioSource;
 
     private CapsuleCollider capsule;
+    private Vector3 previousPosition;
     public Material GroundMaterial { get; private set; }
     public SurfaceCategory CurrentCategory { get; private set; }
 
@@ -48,24 +50,105 @@ public class FoostepsPlayer : MonoBehaviour
         }
     }
 
-    private void Update()
+    private void Start()
     {
+        previousPosition = transform.position;
+        InvokeRepeating(nameof(CheckGroundAndPlayFootstep), 0f, 0.5f);
+    }
+
+    private void CheckGroundAndPlayFootstep()
+    {
+        Vector3 movement = transform.position - previousPosition;
+        previousPosition = transform.position;
+        bool isMoving = new Vector2(movement.x, movement.z).sqrMagnitude > 0.0001f;
+
         Vector3 origin = capsule.bounds.center;
         origin.y = capsule.bounds.min.y + 0.05f;
 
         if (Physics.Raycast(origin, Vector3.down, out RaycastHit hit,
                 rayDistance, groundLayers, QueryTriggerInteraction.Ignore))
         {
-            Renderer hitRenderer = hit.collider.GetComponent<Renderer>();
-            GroundMaterial = hitRenderer != null ? hitRenderer.sharedMaterial : null;
+            GroundMaterial = GetHitMaterial(hit);
             CurrentCategory = FindCategory(GroundMaterial);
-            Debug.Log(CurrentCategory);
+            if (isMoving)
+            {
+                PlayFootstepSound();
+            }
         }
         else
         {
             GroundMaterial = null;
             CurrentCategory = null;
         }
+    }
+
+    private Material GetHitMaterial(RaycastHit hit)
+    {
+        if (hit.collider == null)
+        {
+            return null;
+        }
+
+        Renderer hitRenderer = hit.collider.GetComponent<Renderer>();
+        if (hitRenderer == null)
+        {
+            hitRenderer = hit.collider.GetComponentInParent<Renderer>();
+        }
+
+        if (hitRenderer == null)
+        {
+            return null;
+        }
+
+        Material[] sharedMats = hitRenderer.sharedMaterials;
+        if (sharedMats == null || sharedMats.Length == 0)
+        {
+            return null;
+        }
+
+        MeshCollider meshCollider = hit.collider as MeshCollider;
+        MeshFilter meshFilter = hitRenderer.GetComponent<MeshFilter>();
+
+        if (meshCollider == null || meshCollider.sharedMesh == null ||
+            meshFilter == null || meshFilter.sharedMesh == null)
+        {
+            return sharedMats[0];
+        }
+
+        Mesh mesh = meshFilter.sharedMesh;
+        int triangleIndex = hit.triangleIndex;
+        if (triangleIndex < 0 || !mesh.isReadable)
+        {
+            return sharedMats[0];
+        }
+
+        int submeshIndex = GetSubmeshIndex(mesh, triangleIndex);
+        if (submeshIndex >= 0 && submeshIndex < sharedMats.Length)
+        {
+            return sharedMats[submeshIndex];
+        }
+
+        return sharedMats[0];
+    }
+
+    private int GetSubmeshIndex(Mesh mesh, int triangleIndex)
+    {
+        int vertexStart = triangleIndex * 3;
+        int submeshCount = mesh.subMeshCount;
+
+        for (int i = 0; i < submeshCount; i++)
+        {
+            var descriptor = mesh.GetSubMesh(i);
+            int start = descriptor.indexStart;
+            int end = start + descriptor.indexCount;
+
+            if (vertexStart >= start && vertexStart < end)
+            {
+                return i;
+            }
+        }
+
+        return 0;
     }
 
     private SurfaceCategory FindCategory(Material material)
