@@ -33,11 +33,13 @@ public class FoostepsPlayer : MonoBehaviour
     [SerializeField] private List<SurfaceCategory> surfaceCategories = new List<SurfaceCategory>();
 
     [SerializeField] private float rayDistance = 0.2f;
+    [SerializeField] private float footstepInterval = 0.5f;
     [SerializeField] private LayerMask groundLayers = ~0;
     [SerializeField] private AudioSource audioSource;
 
     private CapsuleCollider capsule;
     private Vector3 previousPosition;
+    private float footstepTimer;
     public Material GroundMaterial { get; private set; }
     public SurfaceCategory CurrentCategory { get; private set; }
 
@@ -53,15 +55,29 @@ public class FoostepsPlayer : MonoBehaviour
     private void Start()
     {
         previousPosition = transform.position;
-        InvokeRepeating(nameof(CheckGroundAndPlayFootstep), 0f, 0.5f);
+    }
+
+    private void Update()
+    {
+        Vector3 movement = transform.position - previousPosition;
+        previousPosition = transform.position;
+
+        if (new Vector2(movement.x, movement.z).sqrMagnitude <= 0.0001f)
+        {
+            footstepTimer = 0f;
+            return;
+        }
+
+        footstepTimer += Time.deltaTime;
+        if (footstepTimer >= footstepInterval)
+        {
+            footstepTimer = 0f;
+            CheckGroundAndPlayFootstep();
+        }
     }
 
     private void CheckGroundAndPlayFootstep()
     {
-        Vector3 movement = transform.position - previousPosition;
-        previousPosition = transform.position;
-        bool isMoving = new Vector2(movement.x, movement.z).sqrMagnitude > 0.0001f;
-
         Vector3 origin = capsule.bounds.center;
         origin.y = capsule.bounds.min.y + 0.05f;
 
@@ -70,10 +86,7 @@ public class FoostepsPlayer : MonoBehaviour
         {
             GroundMaterial = GetHitMaterial(hit);
             CurrentCategory = FindCategory(GroundMaterial);
-            if (isMoving)
-            {
-                PlayFootstepSound();
-            }
+            PlayFootstepSound();
         }
         else
         {

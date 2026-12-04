@@ -93,8 +93,8 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 20201, guid: 0000000000000000f000000000000000, type: 0}
-  m_LightingSettings: {fileID: 0}
+  m_LightingDataAsset: {fileID: 112000000, guid: 539c911b7d0a8004ba530c5b80f9d027, type: 2}
+  m_LightingSettings: {fileID: 4890085278179872738, guid: f8e53915512c76f48823eb15bf1c7a7c, type: 2}
 --- !u!196 &4
 NavMeshSettings:
   serializedVersion: 2
@@ -748,6 +748,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 664745168}
     m_Modifications:
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3980608396783382409, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
       propertyPath: m_Name
       value: CandleLamp (19)
@@ -2318,6 +2326,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1817337101}
     m_Modifications:
+    - target: {fileID: 1999362290187025675, guid: fb13eff109d82af4b815f4e5ff3bb647, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6802386126755638808, guid: fb13eff109d82af4b815f4e5ff3bb647, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7018951029968249164, guid: fb13eff109d82af4b815f4e5ff3bb647, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.21
@@ -2525,6 +2541,10 @@ PrefabInstance:
     - target: {fileID: 7339830556950925171, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
       propertyPath: m_Name
       value: small_ceiling_lamp (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7452080788330080108, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7968980643406042569, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
       propertyPath: m_LocalScale.x
@@ -5338,6 +5358,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 664745168}
     m_Modifications:
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3980608396783382409, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
       propertyPath: m_Name
       value: CandleLamp (15)
@@ -5816,6 +5844,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 664745168}
     m_Modifications:
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3980608396783382409, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
       propertyPath: m_Name
       value: CandleLamp (3)
@@ -6332,6 +6368,10 @@ PrefabInstance:
     - target: {fileID: 7339830556950925171, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
       propertyPath: m_Name
       value: small_ceiling_lamp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7452080788330080108, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7968980643406042569, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
       propertyPath: m_LocalScale.x
@@ -11914,6 +11954,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 664745168}
     m_Modifications:
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3980608396783382409, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
       propertyPath: m_Name
       value: CandleLamp (16)
@@ -12042,6 +12090,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1817337101}
     m_Modifications:
+    - target: {fileID: 1999362290187025675, guid: fb13eff109d82af4b815f4e5ff3bb647, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6802386126755638808, guid: fb13eff109d82af4b815f4e5ff3bb647, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7018951029968249164, guid: fb13eff109d82af4b815f4e5ff3bb647, type: 3}
       propertyPath: m_LocalPosition.x
       value: 5.87
@@ -12212,6 +12268,10 @@ PrefabInstance:
     - target: {fileID: 7339830556950925171, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
       propertyPath: m_Name
       value: small_ceiling_lamp (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7452080788330080108, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7968980643406042569, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
       propertyPath: m_LocalScale.x
@@ -15900,6 +15960,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: small_ceiling_lamp (9)
       objectReference: {fileID: 0}
+    - target: {fileID: 7452080788330080108, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7968980643406042569, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3606
@@ -15987,7 +16051,7 @@ Light:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 947830375}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 12
   m_Type: 1
   m_Color: {r: 1, g: 0.95686275, b: 0.8392157, a: 1}
@@ -16030,7 +16094,7 @@ Light:
     serializedVersion: 2
     m_Bits: 4294967295
   m_RenderingLayerMask: 1
-  m_Lightmapping: 4
+  m_Lightmapping: 2
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
   m_BounceIntensity: 1
@@ -16308,6 +16372,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: small_ceiling_lamp (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 7452080788330080108, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7968980643406042569, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3606
@@ -16541,6 +16609,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 664745168}
     m_Modifications:
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3980608396783382409, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
       propertyPath: m_Name
       value: CandleLamp (11)
@@ -17695,6 +17771,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8602620070544150072, guid: 914052f5b4f70d5408eb5def61cffe32, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8602620070544150072, guid: 914052f5b4f70d5408eb5def61cffe32, type: 3}
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -18106,6 +18190,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1817337101}
     m_Modifications:
+    - target: {fileID: 1999362290187025675, guid: fb13eff109d82af4b815f4e5ff3bb647, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6802386126755638808, guid: fb13eff109d82af4b815f4e5ff3bb647, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7018951029968249164, guid: fb13eff109d82af4b815f4e5ff3bb647, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.5
@@ -19120,6 +19212,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 664745168}
     m_Modifications:
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3980608396783382409, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
       propertyPath: m_Name
       value: CandleLamp (13)
@@ -19498,6 +19598,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 664745168}
     m_Modifications:
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3980608396783382409, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
       propertyPath: m_Name
       value: CandleLamp (20)
@@ -19616,6 +19724,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 664745168}
     m_Modifications:
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3980608396783382409, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
       propertyPath: m_Name
       value: CandleLamp (18)
@@ -20713,6 +20829,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 664745168}
     m_Modifications:
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3980608396783382409, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
       propertyPath: m_Name
       value: CandleLamp (17)
@@ -22512,6 +22636,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: small_ceiling_lamp (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 7452080788330080108, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7968980643406042569, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3606
@@ -22919,6 +23047,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 664745168}
     m_Modifications:
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3980608396783382409, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
       propertyPath: m_Name
       value: CandleLamp (2)
@@ -27662,6 +27798,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: small_ceiling_lamp (8)
       objectReference: {fileID: 0}
+    - target: {fileID: 7452080788330080108, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7968980643406042569, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3606
@@ -28818,6 +28958,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 664745168}
     m_Modifications:
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3980608396783382409, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
       propertyPath: m_Name
       value: CandleLamp (14)
@@ -29035,6 +29183,10 @@ PrefabInstance:
     - target: {fileID: 7339830556950925171, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
       propertyPath: m_Name
       value: small_ceiling_lamp (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7452080788330080108, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7968980643406042569, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
       propertyPath: m_LocalScale.x
@@ -30766,6 +30918,56 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7005995626044412672, guid: 7df69ea3f3b90d24a8c1b0e3992f0cab, type: 3}
   m_PrefabInstance: {fileID: 1758862285}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1764011956
+GameObject:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1764011958}
+  - component: {fileID: 1764011957}
+  m_Layer: 0
+  m_Name: ProbeVolumePerSceneData
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1764011957
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1764011956}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a83d2f7ae04ab6f4f99b0d85377be998, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.ProbeVolumePerSceneData
+  serializedBakingSet: {fileID: 11400000, guid: 0ce696ddee5956843bd8bc996a6ca7d5, type: 2}
+  sceneGUID: 7f58bd6227eea39478398e8c0bfe6a9d
+  obsoleteAsset: {fileID: 0}
+  obsoleteCellSharedDataAsset: {fileID: 0}
+  obsoleteCellSupportDataAsset: {fileID: 0}
+  obsoleteSerializedScenarios: []
+--- !u!4 &1764011958
+Transform:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1764011956}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1766320655
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -31438,6 +31640,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 664745168}
     m_Modifications:
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3980608396783382409, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
       propertyPath: m_Name
       value: CandleLamp (10)
@@ -32585,6 +32795,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: small_ceiling_lamp (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 7452080788330080108, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7968980643406042569, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3606
@@ -33234,6 +33448,10 @@ PrefabInstance:
     - target: {fileID: 7339830556950925171, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
       propertyPath: m_Name
       value: small_ceiling_lamp (10)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7452080788330080108, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7968980643406042569, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
       propertyPath: m_LocalScale.x
@@ -34034,6 +34252,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: small_ceiling_lamp (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 7452080788330080108, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7968980643406042569, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3606
@@ -34246,6 +34468,82 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1994408347}
   m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &2003641110
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2003641112}
+  - component: {fileID: 2003641111}
+  m_Layer: 0
+  m_Name: Adaptive Probe Volume
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2003641111
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2003641110}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cded085d155cde949b60f67a11dbc3bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.ProbeVolume
+  version: 2
+  globalVolume: 0
+  mode: 2
+  size: {x: 54.290337, y: 17.39578, z: 91.75632}
+  overrideRendererFilters: 0
+  minRendererVolumeSize: 0.1
+  objectLayerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  lowestSubdivLevelOverride: 0
+  highestSubdivLevelOverride: 7
+  overridesSubdivLevels: 0
+  mightNeedRebaking: 0
+  cachedTransform:
+    e00: 1
+    e01: 0
+    e02: 0
+    e03: 2.835167
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: -7.092109
+    e20: 0
+    e21: 0
+    e22: 1
+    e23: -21.75084
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  cachedHashCode: 1453201236
+  fillEmptySpaces: 0
+--- !u!4 &2003641112
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2003641110}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -2.835167, y: 7.092109, z: 21.75084}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2008791310
 GameObject:
   m_ObjectHideFlags: 0
@@ -35329,6 +35627,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: small_ceiling_lamp (11)
       objectReference: {fileID: 0}
+    - target: {fileID: 7452080788330080108, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7968980643406042569, guid: ec69c5009dd450849b3d2845ac339514, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.3606
@@ -35570,6 +35872,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 664745168}
     m_Modifications:
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1111912807726528779, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3980608396783382409, guid: 33fc3ea2e564aa8438c6d18cfc704925, type: 3}
       propertyPath: m_Name
       value: CandleLamp (12)
@@ -36487,6 +36797,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PortalCam_F
       objectReference: {fileID: 0}
+    - target: {fileID: 1784385194202320839, guid: f6ebeab4a97596a45a7cc61ee8d9a8d7, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2638385394010001150, guid: f6ebeab4a97596a45a7cc61ee8d9a8d7, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -36558,6 +36872,10 @@ PrefabInstance:
     - target: {fileID: 8331341014091470333, guid: f6ebeab4a97596a45a7cc61ee8d9a8d7, type: 3}
       propertyPath: m_Name
       value: PortalCam_E
+      objectReference: {fileID: 0}
+    - target: {fileID: 8331341014091470333, guid: f6ebeab4a97596a45a7cc61ee8d9a8d7, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8404770755358683767, guid: f6ebeab4a97596a45a7cc61ee8d9a8d7, type: 3}
       propertyPath: portalMaterial
@@ -36870,6 +37188,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PortalCam_C
       objectReference: {fileID: 0}
+    - target: {fileID: 1194050132481476706, guid: e68c6d03d00d44149ae2dc616b90ef68, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1440943154651786413, guid: e68c6d03d00d44149ae2dc616b90ef68, type: 3}
       propertyPath: m_CullingMask.m_Bits
       value: 767
@@ -36982,6 +37304,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 6df66fd344e3ea44f8a1bccf34a43064, type: 2}
+    - target: {fileID: 3459116852635570317, guid: e68c6d03d00d44149ae2dc616b90ef68, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4213003941412511060, guid: e68c6d03d00d44149ae2dc616b90ef68, type: 3}
       propertyPath: m_Name
       value: VisualC
@@ -37021,6 +37347,14 @@ PrefabInstance:
     - target: {fileID: 6581063006443880366, guid: e68c6d03d00d44149ae2dc616b90ef68, type: 3}
       propertyPath: m_Name
       value: PortalCam_D
+      objectReference: {fileID: 0}
+    - target: {fileID: 6581063006443880366, guid: e68c6d03d00d44149ae2dc616b90ef68, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6884198148319352350, guid: e68c6d03d00d44149ae2dc616b90ef68, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7575492273482058056, guid: e68c6d03d00d44149ae2dc616b90ef68, type: 3}
       propertyPath: m_CullingMask.m_Bits
@@ -37149,6 +37483,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1503697496}
     m_Modifications:
+    - target: {fileID: 2815181170220983502, guid: 0134289169f7649418ec742430a1f36b, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2815181170220983502, guid: 0134289169f7649418ec742430a1f36b, type: 3}
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3012701922368310423, guid: 0134289169f7649418ec742430a1f36b, type: 3}
       propertyPath: m_Name
       value: FinalTorrance
@@ -37475,6 +37817,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 538424190}
     m_Modifications:
+    - target: {fileID: 2246915277337569847, guid: 8aebf5f7d9f620f4f901775b318f6035, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2332885013220973825, guid: 8aebf5f7d9f620f4f901775b318f6035, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -37743,3 +38089,5 @@ SceneRoots:
   - {fileID: 288011495}
   - {fileID: 1052140295}
   - {fileID: 345600231}
+  - {fileID: 2003641112}
+  - {fileID: 1764011958}

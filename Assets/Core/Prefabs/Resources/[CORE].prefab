@@ -64,7 +64,7 @@ MonoBehaviour:
   m_MoveRepeatDelay: 0.5
   m_MoveRepeatRate: 0.1
   m_XRTrackingOrigin: {fileID: 0}
-  m_ActionsAsset: {fileID: 0}
+  m_ActionsAsset: {fileID: -944628639613478452, guid: 4419d82f33d36e848b3ed5af4c8da37e, type: 3}
   m_PointAction: {fileID: 0}
   m_MoveAction: {fileID: 0}
   m_SubmitAction: {fileID: 0}
@@ -347,7 +347,7 @@ AudioSource:
   m_GameObject: {fileID: 8118114574781472055}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: -4945415618850396508, guid: 2b36d83fd218f9843892241b629a7394, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
@@ -894,7 +894,7 @@ PrefabInstance:
     - target: {fileID: 8616685848737228376, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
       propertyPath: m_Actions
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: -944628639613478452, guid: 4419d82f33d36e848b3ed5af4c8da37e, type: 3}
     - target: {fileID: 8616685848737228376, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
       propertyPath: m_Enabled
       value: 1
@@ -999,7 +999,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6709303893388758271}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 983221e888eedc94fa91d26165139fe3, type: 3}
   m_Name: 
@@ -1044,6 +1044,8 @@ MonoBehaviour:
     - {fileID: 2100000, guid: 94f34c4ee084741468a1463eab09ad82, type: 2}
     - {fileID: 2100000, guid: 2079c2d716573874ca9a920e87a5aab7, type: 2}
     - {fileID: 2100000, guid: 8bebff9f9641f4f42a009d0a11e35f33, type: 2}
+    - {fileID: 5244255719298431125, guid: cffb0c85b2c609b42bda682847b39a50, type: 3}
+    - {fileID: 2195869201611187223, guid: ec7fb6712bc3c61438f593019b0d802d, type: 3}
     soundPool:
     - {fileID: 8300000, guid: c0e7cc45e2e87c743a00ded347d91744, type: 3}
     - {fileID: 8300000, guid: 1bfaaefcbd9e9434291e14a5add7715c, type: 3}
@@ -1057,6 +1059,7 @@ MonoBehaviour:
     - {fileID: 8300000, guid: faca61b76aee6114a8bd68670c16c548, type: 3}
     - {fileID: 8300000, guid: 91a89b6a2798ac64a81d7e4db22c3292, type: 3}
   rayDistance: 1
+  footstepInterval: 0.5
   groundLayers:
     serializedVersion: 2
     m_Bits: 255
