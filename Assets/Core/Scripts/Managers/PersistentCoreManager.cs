@@ -1,29 +1,31 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using StarterAssets;
 
 public class PersistentCoreManager : MonoBehaviour
 {
     private const string CORE_PREFAB_PATH = "[CORE]";
 
+    // Noms exacts des scènes où le [CORE] ne doit PAS être chargé
+    private static readonly string[] EXCLUDED_SCENES = { "Menu", "MainMenu" };
+
     public static PersistentCoreManager Instance { get; private set; }
 
     [Header("Références Joueur & Caméra")]
     [SerializeField] private GameObject playerGameObject;
-    [SerializeField] public Camera mainCamera;
+    public Camera mainCamera;
     [SerializeField] private FirstPersonController playerController;
     [SerializeField] private PlayerInteractor playerInteractor;
 
     [Header("Systèmes Core")]
     [SerializeField] private CountdownTimer countdownTimer;
 
-    // Propriétés d'accès direct aux sous-systèmes
     public GameObject PlayerGameObject => playerGameObject;
     public Transform PlayerTransform => playerGameObject != null ? playerGameObject.transform : null;
     public Camera MainCamera => mainCamera;
     public FirstPersonController PlayerController => playerController;
     public PlayerInteractor PlayerInteractor => playerInteractor;
     
-    // Accès direct au CountdownTimer
     public CountdownTimer CountdownTimer
     {
         get
@@ -36,9 +38,33 @@ public class PersistentCoreManager : MonoBehaviour
         }
     }
 
-    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void RegisterSceneHook()
+    {
+        SceneManager.sceneLoaded -= OnSceneLoaded;
+        SceneManager.sceneLoaded += OnSceneLoaded;
+    }
+
+    private static void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        if (IsSceneExcluded(scene.name))
+        {
+            if (Instance != null)
+            {
+                Destroy(Instance.gameObject);
+                Instance = null;
+            }
+            return;
+        }
+
+        AutoInitializeCore();
+    }
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
     private static void AutoInitializeCore()
     {
+        if (IsSceneExcluded(SceneManager.GetActiveScene().name)) return;
+
         if (Instance != null) return;
 
         PersistentCoreManager existingInScene = FindFirstObjectByType<PersistentCoreManager>();
@@ -56,6 +82,15 @@ public class PersistentCoreManager : MonoBehaviour
         {
             Debug.LogError($"[CORE] ERREUR : Aucun Prefab trouvé dans 'Resources/{CORE_PREFAB_PATH}.prefab'");
         }
+    }
+
+    private static bool IsSceneExcluded(string sceneName)
+    {
+        foreach (string excluded in EXCLUDED_SCENES)
+        {
+            if (sceneName == excluded) return true;
+        }
+        return false;
     }
 
     private void Awake()
