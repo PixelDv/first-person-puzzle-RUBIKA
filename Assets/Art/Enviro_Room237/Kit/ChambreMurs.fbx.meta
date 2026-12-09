@@ -7,8 +7,23 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: Base
+    second: {fileID: 2100000, guid: 9e30d145864f2ed4fab136e8b4bb4d02, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: CARPET
     second: {fileID: 2100000, guid: 801cf748fd298ea4e9fe4691fcafd297, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DoorFrame.001
+    second: {fileID: 2100000, guid: c488640045be5034594e3364435ef401, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.009
+    second: {fileID: 2100000, guid: 9e30d145864f2ed4fab136e8b4bb4d02, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -37,6 +52,16 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: bas.001
+    second: {fileID: 2100000, guid: c488640045be5034594e3364435ef401, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: black
+    second: {fileID: 2100000, guid: fee383a5d56c98b4393e77b9e530ea97, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: floor
     second: {fileID: 2100000, guid: a8596f57eee6b054dab195bcb522dd7b, type: 2}
   - first:
@@ -49,6 +74,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: pAPIERpEINT
     second: {fileID: 2100000, guid: 3569689184240524a92bc45abcb90392, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: yellow
+    second: {fileID: 2100000, guid: ddbca01397eef7141a6d0ef3f1fa7fd6, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
