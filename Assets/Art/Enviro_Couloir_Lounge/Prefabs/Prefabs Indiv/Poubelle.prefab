@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 5681714625623826635}
   - component: {fileID: 8752282758354317166}
   - component: {fileID: 6814699977125452708}
+  - component: {fileID: 6694752546107235483}
   m_Layer: 0
   m_Name: Poubelle
   m_TagString: Untagged
@@ -90,6 +91,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &6694752546107235483
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5013159451377760881}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -6203748723650272686, guid: a9ff2f442574a9e4a976e5f0580bd968, type: 3}
 --- !u!1 &6846893439014888329
 GameObject:
   m_ObjectHideFlags: 0
