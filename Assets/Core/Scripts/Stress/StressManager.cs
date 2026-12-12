@@ -73,7 +73,7 @@ public class StressManager : MonoBehaviour
     // VARIABLES
     // ==========================================
     //stress
-    private int stress = 0;
+    private int stress = 80;
     private int room_activity = 0;
     private int room_multiplicator = 1;
     private string room_name;
@@ -177,6 +177,7 @@ public class StressManager : MonoBehaviour
     void Update()
     {
         // UPDATE STRESS every 1 second
+        /*
         timer += Time.deltaTime;
         if (!safe_zone)
         {
@@ -198,13 +199,9 @@ public class StressManager : MonoBehaviour
         ambiantLayer1.volume = Mathf.Lerp(0.5f, 1.0f, layer1T);
         ambiantLayer2.volume = Mathf.InverseLerp(40f, 80f, stress); //starts at 0f volume (stress 40) -> 1.0f volume (stress 80)
         ambiantLayer3.volume = Mathf.InverseLerp(75f, 100f, stress); //starts at 0f volume (stress 75) -> 1.0f volume (stress 100)
-
-        //TESTING
-        if (Keyboard.current != null && Keyboard.current.pKey.wasPressedThisFrame)
-        {
-            //fireJumpscare("in_front", 10f, 3f);
-            jumpscare_active = !jumpscare_active;
-        }
+        */
+        
+        timer += Time.deltaTime;
 
         SimpleUTurnCheck();
     }
@@ -245,7 +242,7 @@ public class StressManager : MonoBehaviour
         while (true)
         {
             //Dynamically wait time based on stress
-            float waitTime = Mathf.Lerp(max_event_time, min_event_time, stress / 100f); //prend un temps entre 10 et 2 sec
+            float waitTime = 5f;
             yield return new WaitForSeconds(waitTime);
 
             WeightedEvent pickedEvent = PickEvent();
