@@ -162,7 +162,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &5644551333208813500
 Transform:
   m_ObjectHideFlags: 0
@@ -211,7 +211,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cdfaeb60d25566a4c9c6ee503d88964a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Shine
-  on: 1
+  coreManager: {fileID: 0}
+  ShineDistance: 1
 --- !u!1 &8616685848737228372
 GameObject:
   m_ObjectHideFlags: 0

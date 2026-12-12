@@ -3,7 +3,27 @@ guid: 2f915d877ad8d8b4aa96c279cebbb503
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: candle
+    second: {fileID: 2100000, guid: 48d03c1540315f34fbfb32adb5173496, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: chandelier_details
+    second: {fileID: 2100000, guid: e8993a797c4cae44ab096e35173e305f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: darkMetal
+    second: {fileID: 2100000, guid: a83ca2d6e7ec93a4985a26a7dc08532f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: darkMetal.002
+    second: {fileID: 2100000, guid: a83ca2d6e7ec93a4985a26a7dc08532f, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
@@ -47,7 +67,7 @@ ModelImporter:
     nodeNameCollisionStrategy: 1
     fileIdsGeneration: 2
     swapUVChannels: 0
-    generateSecondaryUV: 0
+    generateSecondaryUV: 1
     useFileUnits: 1
     keepQuads: 0
     weldVertices: 1

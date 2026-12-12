@@ -6,17 +6,11 @@ using UnityEngine;
 using UnityEngine.Events;
 using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
+using UnityEngine.Serialization;
 
 /*
 TO DO :
-- JUMPSCARE
-   - capture mouse velocity
-   - active jumpscare
-   - triggers
-       - corridor turning
-       - turning 180°
-       - 
-   - gore mod
+- audio
 */
 
 
@@ -68,6 +62,12 @@ public class StressManager : MonoBehaviour
     public float min_spawn_clearance = 6f;
     [Tooltip("à quelle lenteur max le joueur peu se retourner et activé un jumpscare")]
     public float maxUTurnTime = 1.5f;
+    
+    [Header("🎶 Ambient")]
+    [Tooltip("3 layers of stress")]
+    public AudioSource ambiantLayer1;
+    public AudioSource ambiantLayer2;
+    public AudioSource ambiantLayer3;
 
     // ==========================================
     // VARIABLES
@@ -88,9 +88,11 @@ public class StressManager : MonoBehaviour
     private Vector3 savedForward;
     private Vector3 lastFrameForward;
     private float turnTimer = 0f;
-
+    //ambient
+    
     private float timer = 0f;
     [HideInInspector] public PersistentCoreManager coreManager;
+    [HideInInspector] public bool safe_zone = false;
 
     // ==========================================
     // START FUNCTIONS
@@ -176,12 +178,26 @@ public class StressManager : MonoBehaviour
     {
         // UPDATE STRESS every 1 second
         timer += Time.deltaTime;
-        if (timer >= score_update_timer)
+        if (!safe_zone)
         {
-            timer -= score_update_timer; 
-            stress += (room_activity + shine_score) * room_multiplicator;
-            stress = Mathf.Clamp(stress, 0, 100);
+            if (timer >= score_update_timer)
+            {
+                timer -= score_update_timer; 
+                stress += (room_activity + shine_score) * room_multiplicator;
+                stress = Mathf.Clamp(stress, 0, 100);
+            }
         }
+        else
+        {
+            stress = Mathf.Clamp(stress - 4, 0, 100); //decrease stress if in safe zone
+        }
+        
+        //UPDATE AMBIENT VOLUMES
+        float layer1T = Mathf.InverseLerp(0f, 100f, stress);
+        
+        ambiantLayer1.volume = Mathf.Lerp(0.5f, 1.0f, layer1T);
+        ambiantLayer2.volume = Mathf.InverseLerp(40f, 80f, stress); //starts at 0f volume (stress 40) -> 1.0f volume (stress 80)
+        ambiantLayer3.volume = Mathf.InverseLerp(75f, 100f, stress); //starts at 0f volume (stress 75) -> 1.0f volume (stress 100)
 
         //TESTING
         if (Keyboard.current != null && Keyboard.current.pKey.wasPressedThisFrame)
@@ -509,7 +525,13 @@ public class StressManager : MonoBehaviour
             fireJumpscare("in_front", min_spawn_clearance, 1.5f);
         }
     }
-
+    
+    //AMBIENT AUDIO SYSTEM
+    private void setAmbiantVolumes()
+    {
+        
+    }
+    
     //HELPERS
     //create an event in one line instead of multiples
     private WeightedEvent CreateEvent(string eventName, float weight, UnityAction action) 

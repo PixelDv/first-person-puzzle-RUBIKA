@@ -25,7 +25,7 @@ Transform:
   m_GameObject: {fileID: 6218085473945976591}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 24.9, y: 0, z: 6.6}
+  m_LocalPosition: {x: 24.9, y: 0.05, z: 6.6}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -46,7 +46,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7b43e948367c3af40adbb0b37ee84e21, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.05
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7b43e948367c3af40adbb0b37ee84e21, type: 3}
       propertyPath: m_LocalPosition.z
@@ -54,7 +54,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7b43e948367c3af40adbb0b37ee84e21, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.7071067
+      value: 0.7071068
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7b43e948367c3af40adbb0b37ee84e21, type: 3}
       propertyPath: m_LocalRotation.x
@@ -62,15 +62,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7b43e948367c3af40adbb0b37ee84e21, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7b43e948367c3af40adbb0b37ee84e21, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7b43e948367c3af40adbb0b37ee84e21, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
+      value: -90
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 7b43e948367c3af40adbb0b37ee84e21, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
@@ -80,6 +80,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 7b43e948367c3af40adbb0b37ee84e21, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 3249e78ff5ff0674f925b54e33f80e30, type: 2}
     - target: {fileID: 919132149155446097, guid: 7b43e948367c3af40adbb0b37ee84e21, type: 3}
       propertyPath: m_Name
       value: SeparationPlafond_Moyenne
