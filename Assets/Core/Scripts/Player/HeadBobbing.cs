@@ -34,7 +34,7 @@ public class HeadBobbing : MonoBehaviour
 
         if(Mathf.Abs(velocity) > 0.0001f)
         {
-            targetAmplitude = idleAmplitude + (velocity * 0.4f); //Scale bob intensity from idle
+            targetAmplitude = idleAmplitude + (velocity * 0.1f); //Scale bob intensity from idle
             targetFrequency = idleFrequency + (velocity * 0.6f); //Scale bob frequency from idle
         }
 

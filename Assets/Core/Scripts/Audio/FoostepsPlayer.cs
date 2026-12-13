@@ -1,54 +1,67 @@
-using System;
 using System.Collections.Generic;
 using UnityEngine;
 
 public class FoostepsPlayer : MonoBehaviour
 {
-    //VARIABLES
-    [Serializable] //Materials & Audio Sources
-    public class SurfaceCategory
-    {
-        public string categoryName;
-        public List<Material> materials = new List<Material>();
-        public List<AudioClip> soundPool = new List<AudioClip>();
+    [Header("Footstep Audio")]
+    [SerializeField] private List<AudioClip> footstepSounds = new List<AudioClip>();
+    [SerializeField] private AudioSource footstepAudioSource;
 
-        public bool Matches(Material target)
-        {
-            return target != null && materials.Contains(target);
-        }
+    [Header("Breathing Audio (Dual-Source Crossfade)")]
+    [SerializeField] private AudioClip breathingClip;
+    [SerializeField] private AudioSource breathingSourceA;
+    [SerializeField] private AudioSource breathingSourceB;
+    [Range(0f, 1f)]
+    [SerializeField] private float maxBreathingVolume = 1f;
 
-        public AudioClip GetRandomSound()
-        {
-            if (soundPool == null || soundPool.Count == 0)
-            {
-                return null;
-            }
+    [Header("Breathing Timing & Fades")]
+    [SerializeField] private float runSpeedThreshold = 5.5f;
+    [Tooltip("How many seconds of continuous running before breathing starts fading in.")]
+    [SerializeField] private float breathStartDelay = 1.5f;
+    [Tooltip("How long it takes for breathing to gradually fade in to full volume.")]
+    [SerializeField] private float breathFadeInDuration = 1.5f;
+    [Tooltip("Where the active running loop begins (seconds).")]
+    [SerializeField] private float breathLoopStart = 0.0f;
+    [Tooltip("Where the running loop ends and the recovery wind-down begins (seconds).")]
+    [SerializeField] private float breathLoopEnd = 5.2f;
+    [Tooltip("Crossfade duration in seconds for loop wraps and wind-down transitions.")]
+    [SerializeField] private float breathCrossfadeDuration = 0.35f;
+    [SerializeField] private Vector2 breathingPitchRange = new Vector2(0.92f, 1.08f);
 
-            int index = UnityEngine.Random.Range(0, soundPool.Count);
-            return soundPool[index];
-        }
-    }
-
-    // VALUES
-    [SerializeField] private List<SurfaceCategory> surfaceCategories = new List<SurfaceCategory>();
-
+    [Header("Ground Check")]
     [SerializeField] private float rayDistance = 0.2f;
-    [SerializeField] private float footstepInterval = 0.5f;
     [SerializeField] private LayerMask groundLayers = ~0;
-    [SerializeField] private AudioSource audioSource;
+
+    [Header("Footstep Settings")]
+    [SerializeField] private float baseFootstepInterval = 0.5f;
+    [SerializeField] private float referenceWalkSpeed = 4f;
+    [SerializeField] private float minFootstepInterval = 0.2f;
+    [SerializeField] private Vector2 footstepPitchRange = new Vector2(0.95f, 1.05f);
 
     private CapsuleCollider capsule;
     private Vector3 previousPosition;
     private float footstepTimer;
-    public Material GroundMaterial { get; private set; }
-    public SurfaceCategory CurrentCategory { get; private set; }
+    private int lastFootstepIndex = -1;
+
+    // Breathing state
+    private float runDurationTimer;
+    private bool isBreathingActive;
+    private bool useSourceA = true;
+    private float crossfadeTimer;
+    private float currentTransitionDuration;
+    private bool isCrossfading;
+    private float targetVolumeA;
+    private float targetVolumeB;
+
+    public bool IsGrounded { get; private set; }
+    public float CurrentHorizontalSpeed { get; private set; }
 
     private void Awake()
     {
         capsule = GetComponent<CapsuleCollider>();
-        if (audioSource == null)
+        if (footstepAudioSource == null)
         {
-            audioSource = GetComponent<AudioSource>();
+            footstepAudioSource = GetComponent<AudioSource>();
         }
     }
 
@@ -62,137 +75,196 @@ public class FoostepsPlayer : MonoBehaviour
         Vector3 movement = transform.position - previousPosition;
         previousPosition = transform.position;
 
-        if (new Vector2(movement.x, movement.z).sqrMagnitude <= 0.0001f)
+        float horizontalDistance = new Vector2(movement.x, movement.z).magnitude;
+        CurrentHorizontalSpeed = Time.deltaTime > 0f ? horizontalDistance / Time.deltaTime : 0f;
+
+        IsGrounded = CheckGrounded();
+
+        UpdateFootsteps();
+        UpdateBreathing();
+    }
+
+    private void UpdateFootsteps()
+    {
+        if (CurrentHorizontalSpeed <= 0.05f || !IsGrounded)
         {
             footstepTimer = 0f;
             return;
         }
 
+        float speedRatio = Mathf.Max(0.1f, CurrentHorizontalSpeed / referenceWalkSpeed);
+        float dynamicInterval = Mathf.Max(minFootstepInterval, baseFootstepInterval / speedRatio);
+
         footstepTimer += Time.deltaTime;
-        if (footstepTimer >= footstepInterval)
+        if (footstepTimer >= dynamicInterval)
         {
             footstepTimer = 0f;
-            CheckGroundAndPlayFootstep();
+            PlayRandomFootstep();
         }
     }
 
-    private void CheckGroundAndPlayFootstep()
+    private void UpdateBreathing()
     {
-        Vector3 origin = capsule.bounds.center;
-        origin.y = capsule.bounds.min.y + 0.05f;
-
-        if (Physics.Raycast(origin, Vector3.down, out RaycastHit hit,
-                rayDistance, groundLayers, QueryTriggerInteraction.Ignore))
+        if (breathingSourceA == null || breathingSourceB == null || breathingClip == null)
         {
-            GroundMaterial = GetHitMaterial(hit);
-            CurrentCategory = FindCategory(GroundMaterial);
-            PlayFootstepSound();
+            return;
+        }
+
+        bool isRunning = CurrentHorizontalSpeed >= runSpeedThreshold;
+
+        if (isRunning)
+        {
+            runDurationTimer += Time.deltaTime;
         }
         else
         {
-            GroundMaterial = null;
-            CurrentCategory = null;
-        }
-    }
-
-    private Material GetHitMaterial(RaycastHit hit)
-    {
-        if (hit.collider == null)
-        {
-            return null;
+            runDurationTimer = Mathf.Max(0f, runDurationTimer - Time.deltaTime * 1.5f);
         }
 
-        Renderer hitRenderer = hit.collider.GetComponent<Renderer>();
-        if (hitRenderer == null)
+        AudioSource activeSource = useSourceA ? breathingSourceA : breathingSourceB;
+        AudioSource inactiveSource = useSourceA ? breathingSourceB : breathingSourceA;
+
+        // 1. Trigger gradual fade-in after running past the delay threshold
+        if (isRunning && !isBreathingActive && runDurationTimer >= breathStartDelay)
         {
-            hitRenderer = hit.collider.GetComponentInParent<Renderer>();
+            isBreathingActive = true;
+            StartVoice(activeSource, breathLoopStart, 0f, maxBreathingVolume);
+            BeginTransition(breathFadeInDuration);
         }
-
-        if (hitRenderer == null)
+        // 2. While actively running & breathing, crossfade before hitting breathLoopEnd
+        else if (isRunning && isBreathingActive)
         {
-            return null;
-        }
-
-        Material[] sharedMats = hitRenderer.sharedMaterials;
-        if (sharedMats == null || sharedMats.Length == 0)
-        {
-            return null;
-        }
-
-        MeshCollider meshCollider = hit.collider as MeshCollider;
-        MeshFilter meshFilter = hitRenderer.GetComponent<MeshFilter>();
-
-        if (meshCollider == null || meshCollider.sharedMesh == null ||
-            meshFilter == null || meshFilter.sharedMesh == null)
-        {
-            return sharedMats[0];
-        }
-
-        Mesh mesh = meshFilter.sharedMesh;
-        int triangleIndex = hit.triangleIndex;
-        if (triangleIndex < 0 || !mesh.isReadable)
-        {
-            return sharedMats[0];
-        }
-
-        int submeshIndex = GetSubmeshIndex(mesh, triangleIndex);
-        if (submeshIndex >= 0 && submeshIndex < sharedMats.Length)
-        {
-            return sharedMats[submeshIndex];
-        }
-
-        return sharedMats[0];
-    }
-
-    private int GetSubmeshIndex(Mesh mesh, int triangleIndex)
-    {
-        int vertexStart = triangleIndex * 3;
-        int submeshCount = mesh.subMeshCount;
-
-        for (int i = 0; i < submeshCount; i++)
-        {
-            var descriptor = mesh.GetSubMesh(i);
-            int start = descriptor.indexStart;
-            int end = start + descriptor.indexCount;
-
-            if (vertexStart >= start && vertexStart < end)
+            float triggerPoint = breathLoopEnd - breathCrossfadeDuration;
+            if (!isCrossfading && activeSource.isPlaying && activeSource.time >= triggerPoint)
             {
-                return i;
+                SwapVoices(out activeSource, out inactiveSource);
+                StartVoice(activeSource, breathLoopStart, 0f, maxBreathingVolume);
+                BeginTransition(breathCrossfadeDuration);
             }
         }
-
-        return 0;
-    }
-
-    private SurfaceCategory FindCategory(Material material)
-    {
-        if (material == null)
+        // 3. Stopped running while breathing was active -> crossfade into wind-down section
+        else if (!isRunning && isBreathingActive)
         {
-            return null;
+            isBreathingActive = false;
+            runDurationTimer = 0f;
+
+            // Match wind-down volume to how loud the breathing had faded in so far
+            float currentLevel = activeSource.volume;
+
+            SwapVoices(out activeSource, out inactiveSource);
+            StartVoice(activeSource, breathLoopEnd, 0f, currentLevel);
+            BeginTransition(breathCrossfadeDuration);
         }
 
-        for (int i = 0; i < surfaceCategories.Count; i++)
+        // 4. Process active fade-in / crossfade
+        if (isCrossfading)
         {
-            if (surfaceCategories[i] != null && surfaceCategories[i].Matches(material))
+            crossfadeTimer += Time.deltaTime;
+            float t = currentTransitionDuration > 0f ? Mathf.Clamp01(crossfadeTimer / currentTransitionDuration) : 1f;
+
+            // Smooth S-curve fade so volume ramps gently from silence
+            float smoothT = t * t * (3f - 2f * t);
+            float activeTarget = useSourceA ? targetVolumeA : targetVolumeB;
+            float inactiveTarget = useSourceA ? targetVolumeB : targetVolumeA;
+
+            activeSource.volume = smoothT * activeTarget;
+
+            if (inactiveSource.isPlaying)
             {
-                return surfaceCategories[i];
+                inactiveSource.volume = (1f - smoothT) * inactiveTarget;
+            }
+
+            if (t >= 1f)
+            {
+                isCrossfading = false;
+                activeSource.volume = activeTarget;
+                if (inactiveSource.isPlaying)
+                {
+                    inactiveSource.Stop();
+                    inactiveSource.volume = 0f;
+                }
             }
         }
-
-        return null;
     }
 
-    public void PlayFootstepSound()
+    private void SwapVoices(out AudioSource activeSource, out AudioSource inactiveSource)
     {
-        if (CurrentCategory == null || audioSource == null)
+        useSourceA = !useSourceA;
+        activeSource = useSourceA ? breathingSourceA : breathingSourceB;
+        inactiveSource = useSourceA ? breathingSourceB : breathingSourceA;
+    }
+
+    private void BeginTransition(float duration)
+    {
+        isCrossfading = true;
+        crossfadeTimer = 0f;
+        currentTransitionDuration = duration;
+    }
+
+    private void StartVoice(AudioSource source, float startTime, float initialVolume, float targetVolume)
+    {
+        source.clip = breathingClip;
+        source.loop = false;
+        source.time = Mathf.Clamp(startTime, 0f, breathingClip.length - 0.05f);
+        source.pitch = Random.Range(breathingPitchRange.x, breathingPitchRange.y);
+        source.volume = initialVolume;
+
+        if (source == breathingSourceA)
+        {
+            targetVolumeA = targetVolume;
+        }
+        else
+        {
+            targetVolumeB = targetVolume;
+        }
+
+        source.Play();
+    }
+
+    private bool CheckGrounded()
+    {
+        if (capsule == null)
+        {
+            return false;
+        }
+
+        Vector3 origin = capsule.bounds.center;
+        origin.y = capsule.bounds.min.y + 0.05f;
+
+        return Physics.Raycast(origin, Vector3.down, rayDistance, groundLayers, QueryTriggerInteraction.Ignore);
+    }
+
+    public void PlayRandomFootstep()
+    {
+        if (footstepAudioSource == null || footstepSounds == null || footstepSounds.Count == 0)
         {
             return;
         }
 
-        AudioClip clip = CurrentCategory.GetRandomSound();
+        int index = GetNonRepeatingIndex(footstepSounds.Count, lastFootstepIndex);
+        lastFootstepIndex = index;
+
+        AudioClip clip = footstepSounds[index];
         if (clip != null)
         {
-            audioSource.PlayOneShot(clip);
+            footstepAudioSource.pitch = Random.Range(footstepPitchRange.x, footstepPitchRange.y);
+            footstepAudioSource.PlayOneShot(clip);
         }
+    }
+
+    private int GetNonRepeatingIndex(int count, int lastIndex)
+    {
+        if (count <= 1)
+        {
+            return 0;
+        }
+
+        int index = Random.Range(0, count);
+        if (index == lastIndex)
+        {
+            index = (index + Random.Range(1, count)) % count;
+        }
+
+        return index;
     }
 }
