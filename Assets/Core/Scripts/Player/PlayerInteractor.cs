@@ -29,10 +29,10 @@ public class PlayerInteractor : MonoBehaviour
     [SerializeField] private bool fullReachThroughPortal = true;
 
     [Header("UI Crosshair")]
-    [SerializeField] private Image crosshairImage;
+    [SerializeField] private Image crosshairImage;    // Ton viseur par défaut
     [SerializeField] private Color defaultColor = Color.white;
-    [SerializeField] private Color interactableColor = Color.green;
-    [SerializeField] private Color activeColor = Color.red;
+    [SerializeField] private Image interactableImage; // Icône "sélectionnable"
+    [SerializeField] private Image grabbingImage;     // Icône "attraper"
 
     private IInteractable currentInteractable;
     private PlayerInput playerInput;
@@ -269,30 +269,44 @@ public class PlayerInteractor : MonoBehaviour
     
     private void UpdateCrosshair()
     {
-        if (crosshairImage == null) return;
-
         if (currentInteractable is InteractableObject grabbable && !grabbable.IsHeld)
         {
             currentInteractable = null;
         }
 
+        // 1. En train de porter / manipuler un objet
         if (currentInteractable != null)
         {
-            crosshairImage.enabled = false;
+            SetCrosshairState(defaultActive: false, interactableActive: false, grabbingActive: true);
             return;
         }
 
-        crosshairImage.enabled = true;
-
+        // 2. Vise un objet interactif à portée
         if (PerformPortalRaycast(out RaycastHit hit, out _))
         {
             if (hit.collider.GetComponent<IInteractable>() != null)
             {
-                crosshairImage.color = interactableColor;
+                SetCrosshairState(defaultActive: false, interactableActive: true, grabbingActive: false);
                 return;
             }
         }
 
-        crosshairImage.color = defaultColor;
+        // 3. Rien à portée -> viseur par défaut avec sa couleur personnalisée
+        SetCrosshairState(defaultActive: true, interactableActive: false, grabbingActive: false);
+    }
+
+    private void SetCrosshairState(bool defaultActive, bool interactableActive, bool grabbingActive)
+    {
+        if (crosshairImage != null)
+        {
+            crosshairImage.enabled = defaultActive;
+            if (defaultActive)
+            {
+                crosshairImage.color = defaultColor;
+            }
+        }
+
+        if (interactableImage != null) interactableImage.enabled = interactableActive;
+        if (grabbingImage != null) grabbingImage.enabled = grabbingActive;
     }
 }

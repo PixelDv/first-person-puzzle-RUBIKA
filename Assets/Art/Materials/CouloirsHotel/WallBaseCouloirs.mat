@@ -22,13 +22,13 @@ Material:
   m_PrefabAsset: {fileID: 0}
   m_Name: WallBaseCouloirs
   m_Shader: {fileID: -6465566751694194690, guid: 35ad6ee860345ea44836bead2237276c, type: 3}
-  m_Parent: {fileID: 2100000, guid: cd5c17d0632ec0a49a5e7ba4f2f16774, type: 2}
-  m_ModifiedSerializedProperties: 0
+  m_Parent: {fileID: -876546973899608171, guid: 35ad6ee860345ea44836bead2237276c, type: 3}
+  m_ModifiedSerializedProperties: 10
   m_ValidKeywords: []
   m_InvalidKeywords: []
-  m_LightmapFlags: 4
+  m_LightmapFlags: 2
   m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
+  m_DoubleSidedGI: 1
   m_CustomRenderQueue: -1
   stringTagMap: {}
   disabledShaderPasses:
@@ -44,6 +44,7 @@ Material:
     m_Ints: []
     m_Floats:
     - _UV_Blend: 1
+    - _light_intensity: 0
     m_Colors:
     - _color_tint: {r: 0.9056604, g: 0.90024346, b: 0.8843005, a: 1}
   m_BuildTextureStacks: []
