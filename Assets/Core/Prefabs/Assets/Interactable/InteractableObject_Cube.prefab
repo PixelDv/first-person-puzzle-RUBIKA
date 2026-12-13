@@ -54,12 +54,13 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4327557775182790938, guid: 6130a8832fe7c07458d7bb13c8bf4a7b, type: 3}
       propertyPath: m_Name
-      value: InteractableObject Variant
+      value: InteractableObject_Cube
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 6347770224339057907, guid: 6130a8832fe7c07458d7bb13c8bf4a7b, type: 3}
     - {fileID: 1884233906422343907, guid: 6130a8832fe7c07458d7bb13c8bf4a7b, type: 3}
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 2517726642409677452, guid: 6130a8832fe7c07458d7bb13c8bf4a7b, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 4327557775182790938, guid: 6130a8832fe7c07458d7bb13c8bf4a7b, type: 3}

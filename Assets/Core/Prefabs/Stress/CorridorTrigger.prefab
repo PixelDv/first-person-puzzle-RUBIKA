@@ -103,7 +103,7 @@ GameObject:
   - component: {fileID: 2333721319145882325}
   - component: {fileID: 4392640909562975438}
   - component: {fileID: 3370948625423452783}
-  - component: {fileID: 1944883949774391015}
+  - component: {fileID: 9178268693238745126}
   m_Layer: 0
   m_Name: CorridorTrigger
   m_TagString: Untagged
@@ -163,7 +163,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TriggerVisualizer
   usageTrigger: 0
   opaciteRemplissage: 0.15
---- !u!114 &1944883949774391015
+--- !u!114 &9178268693238745126
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -172,12 +172,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 8296330849077685352}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e86890b6f7e04ef41bced5d059a9c75d, type: 3}
+  m_Script: {fileID: 11500000, guid: 3abaf4f2d359eb94dbbab89189bdff3a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::StressRoomTrigger
-  room_name: 
-  room_activity: 1
-  room_multiplier: 1
-  is_corridor: 0
-  jumpscare_distance: 5
-  reverbAmount: -1000
+  m_EditorClassIdentifier: Assembly-CSharp::CorridorTrigger
+  jumpscare_duration: 1.5
