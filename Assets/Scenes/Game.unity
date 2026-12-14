@@ -1923,6 +1923,7 @@ GameObject:
   - component: {fileID: 85841898}
   - component: {fileID: 85841897}
   - component: {fileID: 85841896}
+  - component: {fileID: 85841899}
   m_Layer: 5
   m_Name: Text1
   m_TagString: Untagged
@@ -2066,6 +2067,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 85841894}
   m_CullTransparentMesh: 1
+--- !u!95 &85841899
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 85841894}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 605d4121ae75f024bbce030ad7fae17d, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1001 &86572864
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6188,6 +6211,7 @@ GameObject:
   - component: {fileID: 362255261}
   - component: {fileID: 362255263}
   - component: {fileID: 362255262}
+  - component: {fileID: 362255264}
   m_Layer: 5
   m_Name: Text2
   m_TagString: Untagged
@@ -6238,14 +6262,14 @@ MonoBehaviour:
     derri\xE8re l'escalier."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 49c3e99ce7ce2f046aaac4488b15f71d, type: 2}
-  m_sharedMaterial: {fileID: 6668869714414719773, guid: 8c1ad30a0337da14e9e935a2a1ec5778, type: 2}
+  m_sharedMaterial: {fileID: -2252524791489473254, guid: 49c3e99ce7ce2f046aaac4488b15f71d, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 0.7176471, g: 0.6784314, b: 0.5176471, a: 1}
+    rgba: 8695223
+  m_fontColor: {r: 0.7176471, g: 0.6784314, b: 0.5176471, a: 0}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -6304,7 +6328,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 1
+  m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &362255263
@@ -6315,6 +6339,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 362255260}
   m_CullTransparentMesh: 1
+--- !u!95 &362255264
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 362255260}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: e30c4f3c6ae3a27488b6af51c937ac8e, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &366504006 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6451405470965467924, guid: 6d5afb805bb24714897241d18257d908, type: 3}
@@ -9624,69 +9670,11 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 572727898}
-        m_TargetAssemblyTypeName: CountdownTimer, Assembly-CSharp
-        m_MethodName: StartTimer
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!4 &572727895 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: d4f2907f598edd54b8b927672096ce7c, type: 3}
   m_PrefabInstance: {fileID: 698281093}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &572727898
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 572727888}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e25000b9a8b74a545ab02fd030bebc47, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CountdownTimer
-  durationInSeconds: 3.5
-  autoStart: 0
-  formatAsMinutes: 1
-  timerText: {fileID: 0}
-  onTimerStart:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1806622651}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
-        m_CallState: 2
-  onTimerEnd:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1806622651}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!1001 &585750679
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11141,6 +11129,7 @@ GameObject:
   - component: {fileID: 629563458}
   - component: {fileID: 629563460}
   - component: {fileID: 629563459}
+  - component: {fileID: 629563461}
   m_Layer: 5
   m_Name: Text2
   m_TagString: Untagged
@@ -11191,7 +11180,7 @@ MonoBehaviour:
     par ici."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 49c3e99ce7ce2f046aaac4488b15f71d, type: 2}
-  m_sharedMaterial: {fileID: 6668869714414719773, guid: 8c1ad30a0337da14e9e935a2a1ec5778, type: 2}
+  m_sharedMaterial: {fileID: -2252524791489473254, guid: 49c3e99ce7ce2f046aaac4488b15f71d, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -11257,7 +11246,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 1
+  m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &629563460
@@ -11268,6 +11257,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 629563457}
   m_CullTransparentMesh: 1
+--- !u!95 &629563461
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 629563457}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 60ee529c7bc3ee345a756915dcd7aed6, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &631357874 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6115274537322011022, guid: 8aebf5f7d9f620f4f901775b318f6035, type: 3}
@@ -12325,9 +12336,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d4f2907f598edd54b8b927672096ce7c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 572727890}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d4f2907f598edd54b8b927672096ce7c, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 572727898}
   m_SourcePrefab: {fileID: 100100000, guid: d4f2907f598edd54b8b927672096ce7c, type: 3}
 --- !u!1001 &699162370
 PrefabInstance:
@@ -13050,15 +13058,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6042493528372333598, guid: 8af6db84c491f504995fe0f3ba01166f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.08
+      value: -13.11
       objectReference: {fileID: 0}
     - target: {fileID: 6042493528372333598, guid: 8af6db84c491f504995fe0f3ba01166f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.795
+      value: 5.62
       objectReference: {fileID: 0}
     - target: {fileID: 6042493528372333598, guid: 8af6db84c491f504995fe0f3ba01166f, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 4.784
+      value: -11.26
       objectReference: {fileID: 0}
     - target: {fileID: 6042493528372333598, guid: 8af6db84c491f504995fe0f3ba01166f, type: 3}
       propertyPath: m_LocalRotation.w
@@ -13317,6 +13325,7 @@ GameObject:
   - component: {fileID: 820642019}
   - component: {fileID: 820642021}
   - component: {fileID: 820642020}
+  - component: {fileID: 820642022}
   m_Layer: 5
   m_Name: Text2
   m_TagString: Untagged
@@ -13363,7 +13372,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Tony: Voici la chambre 237, il parait que c\u2019est la chambre l\xE0
+  m_text: "Tony: Voici la chambre 237, il para\xEEt que c\u2019est la chambre la
     plus \xE9trange de l\u2019h\xF4tel surtout dans la salle de bain."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 49c3e99ce7ce2f046aaac4488b15f71d, type: 2}
@@ -13374,7 +13383,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontColor: {r: 0.7176471, g: 0.6784314, b: 0.5176471, a: 1}
+  m_fontColor: {r: 0.7176471, g: 0.6784314, b: 0.5176471, a: 0}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -13444,6 +13453,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 820642018}
   m_CullTransparentMesh: 1
+--- !u!95 &820642022
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 820642018}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 2850d6b49aa91694792d83148a825446, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &830907365
 GameObject:
   m_ObjectHideFlags: 0
@@ -14871,6 +14902,7 @@ GameObject:
   - component: {fileID: 897522991}
   - component: {fileID: 897522993}
   - component: {fileID: 897522992}
+  - component: {fileID: 897522994}
   m_Layer: 5
   m_Name: TextOurs1
   m_TagString: Untagged
@@ -14917,9 +14949,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Il y a plus de 50, l'ancien gardien de l'h\xF4tel \xE0 assasiner ses deux
-    filles dans ce couloir...Nous n'avons pas pu retrouver leur ourson en peluche
-    le jour du crime..."
+  m_text: "Il y a plus de 50 ans, l'ancien gardien de l'h\xF4tel \xE0 assassin\xE9
+    ses deux filles dans ce couloir...Nous n'avons pas pu retrouver leur ourson en
+    peluche le jour du crime..."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 49c3e99ce7ce2f046aaac4488b15f71d, type: 2}
   m_sharedMaterial: {fileID: -2252524791489473254, guid: 49c3e99ce7ce2f046aaac4488b15f71d, type: 2}
@@ -14929,7 +14961,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4286885303
-  m_fontColor: {r: 0.7176471, g: 0.6784314, b: 0.5176471, a: 1}
+  m_fontColor: {r: 0.7176471, g: 0.6784314, b: 0.5176471, a: 0}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -14999,6 +15031,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 897522990}
   m_CullTransparentMesh: 1
+--- !u!95 &897522994
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 897522990}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 5e9af7a72b98cd54fa9fc39b112a60d8, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &907001071
 GameObject:
   m_ObjectHideFlags: 0
@@ -15892,6 +15946,7 @@ GameObject:
   - component: {fileID: 953084602}
   - component: {fileID: 953084604}
   - component: {fileID: 953084603}
+  - component: {fileID: 953084605}
   m_Layer: 5
   m_Name: Text2
   m_TagString: Untagged
@@ -15948,7 +16003,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontColor: {r: 0.7176471, g: 0.6784314, b: 0.5176471, a: 1}
+  m_fontColor: {r: 0.7176471, g: 0.6784314, b: 0.5176471, a: 0}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -16018,6 +16073,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 953084601}
   m_CullTransparentMesh: 1
+--- !u!95 &953084605
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 953084601}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: f431b763344d9da42904a6f758fcd2cb, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &955222925
 GameObject:
   m_ObjectHideFlags: 0
@@ -16816,6 +16893,7 @@ GameObject:
   - component: {fileID: 1009541724}
   - component: {fileID: 1009541726}
   - component: {fileID: 1009541725}
+  - component: {fileID: 1009541727}
   m_Layer: 6
   m_Name: PorteLounge
   m_TagString: Untagged
@@ -16872,7 +16950,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4286885303
-  m_fontColor: {r: 0.7176471, g: 0.6784314, b: 0.5176471, a: 1}
+  m_fontColor: {r: 0.7176471, g: 0.6784314, b: 0.5176471, a: 0}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -16942,6 +17020,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1009541723}
   m_CullTransparentMesh: 1
+--- !u!95 &1009541727
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1009541723}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: e3718ccb6c2651e418e0b4d98d817e64, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1001 &1015557530
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17531,6 +17631,7 @@ GameObject:
   - component: {fileID: 1063116653}
   - component: {fileID: 1063116655}
   - component: {fileID: 1063116654}
+  - component: {fileID: 1063116656}
   m_Layer: 5
   m_Name: Text2
   m_TagString: Untagged
@@ -17581,13 +17682,13 @@ MonoBehaviour:
     avancer."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 49c3e99ce7ce2f046aaac4488b15f71d, type: 2}
-  m_sharedMaterial: {fileID: 6668869714414719773, guid: 8c1ad30a0337da14e9e935a2a1ec5778, type: 2}
+  m_sharedMaterial: {fileID: -2252524791489473254, guid: 49c3e99ce7ce2f046aaac4488b15f71d, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 8695223
   m_fontColor: {r: 0.7176471, g: 0.6784314, b: 0.5176471, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -17647,7 +17748,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 1
+  m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1063116655
@@ -17658,6 +17759,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1063116652}
   m_CullTransparentMesh: 1
+--- !u!95 &1063116656
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1063116652}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 8f9857217defbfb429ebe09db8fc50ab, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1063336696
 GameObject:
   m_ObjectHideFlags: 0
@@ -19132,7 +19255,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Tony: Ta m\xE8re est dehors\u2026 Rentre vite dans la chambre on te cherche."
+  m_text: "Tony: Ta m\xE8re est dehors\u2026 Rentre vite dans la chambre, on te cherche."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 49c3e99ce7ce2f046aaac4488b15f71d, type: 2}
   m_sharedMaterial: {fileID: 6668869714414719773, guid: 8c1ad30a0337da14e9e935a2a1ec5778, type: 2}
@@ -19763,6 +19886,7 @@ GameObject:
   - component: {fileID: 1179929110}
   - component: {fileID: 1179929112}
   - component: {fileID: 1179929111}
+  - component: {fileID: 1179929113}
   m_Layer: 5
   m_Name: Text2
   m_TagString: Untagged
@@ -19812,13 +19936,13 @@ MonoBehaviour:
   m_text: 'Tony : Tu devrais t''aventurer un peu plus loin.'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 49c3e99ce7ce2f046aaac4488b15f71d, type: 2}
-  m_sharedMaterial: {fileID: 6668869714414719773, guid: 8c1ad30a0337da14e9e935a2a1ec5778, type: 2}
+  m_sharedMaterial: {fileID: -2252524791489473254, guid: 49c3e99ce7ce2f046aaac4488b15f71d, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 8695223
   m_fontColor: {r: 0.7176471, g: 0.6784314, b: 0.5176471, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -19878,7 +20002,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 1
+  m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1179929112
@@ -19889,6 +20013,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1179929109}
   m_CullTransparentMesh: 1
+--- !u!95 &1179929113
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1179929109}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 630dd69fb5c27a74da0cb6189a16e34f, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1180307606
 GameObject:
   m_ObjectHideFlags: 0
@@ -20763,6 +20909,7 @@ GameObject:
   - component: {fileID: 1250400314}
   - component: {fileID: 1250400316}
   - component: {fileID: 1250400315}
+  - component: {fileID: 1250400317}
   m_Layer: 5
   m_Name: Text2
   m_TagString: Untagged
@@ -20809,7 +20956,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Tony: Il n''y a rien ici, fais demi-tour peut-etre ?'
+  m_text: "Tony: Il n'y a rien ici, fais demi-tour peut-\xEAtre ?"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 49c3e99ce7ce2f046aaac4488b15f71d, type: 2}
   m_sharedMaterial: {fileID: 6668869714414719773, guid: 8c1ad30a0337da14e9e935a2a1ec5778, type: 2}
@@ -20819,7 +20966,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontColor: {r: 0.7176471, g: 0.6784314, b: 0.5176471, a: 1}
+  m_fontColor: {r: 0.7176471, g: 0.6784314, b: 0.5176471, a: 0}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -20889,6 +21036,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1250400313}
   m_CullTransparentMesh: 1
+--- !u!95 &1250400317
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1250400313}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: c79afe774f2e59448927a9f3c95b1a6b, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1273198425
 GameObject:
   m_ObjectHideFlags: 0
@@ -22083,6 +22252,7 @@ GameObject:
   - component: {fileID: 1323930163}
   - component: {fileID: 1323930165}
   - component: {fileID: 1323930164}
+  - component: {fileID: 1323930166}
   m_Layer: 5
   m_Name: Text2
   m_TagString: Untagged
@@ -22133,14 +22303,14 @@ MonoBehaviour:
     le lounge."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 49c3e99ce7ce2f046aaac4488b15f71d, type: 2}
-  m_sharedMaterial: {fileID: 6668869714414719773, guid: 8c1ad30a0337da14e9e935a2a1ec5778, type: 2}
+  m_sharedMaterial: {fileID: -2252524791489473254, guid: 49c3e99ce7ce2f046aaac4488b15f71d, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 0.7176471, g: 0.6784314, b: 0.5176471, a: 1}
+    rgba: 8695223
+  m_fontColor: {r: 0.7176471, g: 0.6784314, b: 0.5176471, a: 0}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -22199,7 +22369,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 1
+  m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1323930165
@@ -22210,6 +22380,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1323930162}
   m_CullTransparentMesh: 1
+--- !u!95 &1323930166
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1323930162}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 75922cd87ab39f84a9c7918eb17a00d2, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1330208262
 GameObject:
   m_ObjectHideFlags: 0
@@ -24487,7 +24679,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e25000b9a8b74a545ab02fd030bebc47, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CountdownTimer
-  durationInSeconds: 5
+  durationInSeconds: 6
   autoStart: 0
   formatAsMinutes: 1
   timerText: {fileID: 0}
@@ -35137,6 +35329,7 @@ GameObject:
   - component: {fileID: 2019711100}
   - component: {fileID: 2019711102}
   - component: {fileID: 2019711101}
+  - component: {fileID: 2019711103}
   m_Layer: 5
   m_Name: TextOurs2
   m_TagString: Untagged
@@ -35183,7 +35376,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Nous...l'avons...perdues...\xE0...cause...de...vous..."
+  m_text: "Nous...l'avons...perdu...\xE0...cause...de...vous..."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 49c3e99ce7ce2f046aaac4488b15f71d, type: 2}
   m_sharedMaterial: {fileID: -2252524791489473254, guid: 49c3e99ce7ce2f046aaac4488b15f71d, type: 2}
@@ -35193,7 +35386,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4286885303
-  m_fontColor: {r: 0.7176471, g: 0.6784314, b: 0.5176471, a: 1}
+  m_fontColor: {r: 0.7176471, g: 0.6784314, b: 0.5176471, a: 0}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -35263,6 +35456,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2019711099}
   m_CullTransparentMesh: 1
+--- !u!95 &2019711103
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2019711099}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 7515018fdeff93e488e7b12651ed44df, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &2020347992 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5835075847398180615, guid: 8aebf5f7d9f620f4f901775b318f6035, type: 3}
@@ -36393,6 +36608,7 @@ GameObject:
   - component: {fileID: 2139254270}
   - component: {fileID: 2139254272}
   - component: {fileID: 2139254271}
+  - component: {fileID: 2139254273}
   m_Layer: 5
   m_Name: TextJumelles
   m_TagString: Untagged
@@ -36449,7 +36665,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4286885303
-  m_fontColor: {r: 0.7176471, g: 0.6784314, b: 0.5176471, a: 1}
+  m_fontColor: {r: 0.7176471, g: 0.6784314, b: 0.5176471, a: 0}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -36519,6 +36735,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2139254269}
   m_CullTransparentMesh: 1
+--- !u!95 &2139254273
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2139254269}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 55e2f51c150946d4182b8fed4fbeb830, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &2141952353
 GameObject:
   m_ObjectHideFlags: 0
