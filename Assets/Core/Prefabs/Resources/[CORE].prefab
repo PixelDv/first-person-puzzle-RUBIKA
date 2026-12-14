@@ -1479,6 +1479,18 @@ PrefabInstance:
       propertyPath: playerController
       value: 
       objectReference: {fileID: 6709303893388758264}
+    - target: {fileID: 6741759084510809268, guid: 83a36a621f7c7ad49bd445df0ec4b812, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6741759084510809268, guid: 83a36a621f7c7ad49bd445df0ec4b812, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6741759084510809268, guid: 83a36a621f7c7ad49bd445df0ec4b812, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6837500192801347791, guid: 83a36a621f7c7ad49bd445df0ec4b812, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -1859,6 +1871,7 @@ MonoBehaviour:
   maxBreathingVolume: 1
   runSpeedThreshold: 3.5
   breathStartDelay: 2
+  breathFadeInDuration: 1.5
   breathLoopStart: 0
   breathLoopEnd: 5.2
   breathCrossfadeDuration: 0.35
