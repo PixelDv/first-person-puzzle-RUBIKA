@@ -14,7 +14,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 2147483647
   m_IsActive: 1
 --- !u!4 &3352834377320033027
 Transform:
@@ -44,9 +44,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3352834377320033027}
     m_Modifications:
+    - target: {fileID: 5667072178795541655, guid: f9a3efd6434d93a488c41bf18c410adb, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 6118459998675118575, guid: f9a3efd6434d93a488c41bf18c410adb, type: 3}
       propertyPath: m_Name
       value: MurPetitCoin
+      objectReference: {fileID: 0}
+    - target: {fileID: 6118459998675118575, guid: f9a3efd6434d93a488c41bf18c410adb, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 6585849278454751337, guid: f9a3efd6434d93a488c41bf18c410adb, type: 3}
       propertyPath: m_LocalPosition.x
@@ -106,9 +114,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3352834377320033027}
     m_Modifications:
+    - target: {fileID: 5667072178795541655, guid: f9a3efd6434d93a488c41bf18c410adb, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 6118459998675118575, guid: f9a3efd6434d93a488c41bf18c410adb, type: 3}
       propertyPath: m_Name
       value: MurPetitCoin (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6118459998675118575, guid: f9a3efd6434d93a488c41bf18c410adb, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 6585849278454751337, guid: f9a3efd6434d93a488c41bf18c410adb, type: 3}
       propertyPath: m_LocalPosition.x
@@ -216,6 +232,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SeparationPlafond_Petit (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 4de86db7e9caab0409a4f784950ca5c2, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -234,6 +254,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3352834377320033027}
     m_Modifications:
+    - target: {fileID: 1715966511040789422, guid: 8e9d445f41f49b04eb24bdca3e278314, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 2061389550474567956, guid: 8e9d445f41f49b04eb24bdca3e278314, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.245
@@ -249,6 +273,10 @@ PrefabInstance:
     - target: {fileID: 5961316005115608318, guid: 8e9d445f41f49b04eb24bdca3e278314, type: 3}
       propertyPath: m_Name
       value: SeparationPlafondPetit
+      objectReference: {fileID: 0}
+    - target: {fileID: 5961316005115608318, guid: 8e9d445f41f49b04eb24bdca3e278314, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 7509100932463035448, guid: 8e9d445f41f49b04eb24bdca3e278314, type: 3}
       propertyPath: m_LocalScale.x
@@ -319,9 +347,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3352834377320033027}
     m_Modifications:
+    - target: {fileID: 256887717847223324, guid: 19e8829cd483fd441b4a39e28b279ca4, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 1970819207194440391, guid: 19e8829cd483fd441b4a39e28b279ca4, type: 3}
       propertyPath: m_Name
       value: PlafondPetit
+      objectReference: {fileID: 0}
+    - target: {fileID: 1970819207194440391, guid: 19e8829cd483fd441b4a39e28b279ca4, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 5278862328873612442, guid: 19e8829cd483fd441b4a39e28b279ca4, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 6141631619792783575, guid: 19e8829cd483fd441b4a39e28b279ca4, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 6811775069802921114, guid: 19e8829cd483fd441b4a39e28b279ca4, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 7567879612746967973, guid: 19e8829cd483fd441b4a39e28b279ca4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -381,9 +429,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3352834377320033027}
     m_Modifications:
+    - target: {fileID: 1041725377911980513, guid: f1cd3d4d451aabc41b86058c4ae69267, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
     - target: {fileID: 3589496048554535439, guid: f1cd3d4d451aabc41b86058c4ae69267, type: 3}
       propertyPath: m_Name
       value: SolPetit
+      objectReference: {fileID: 0}
+    - target: {fileID: 3589496048554535439, guid: f1cd3d4d451aabc41b86058c4ae69267, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
       objectReference: {fileID: 0}
     - target: {fileID: 4774833674094838277, guid: f1cd3d4d451aabc41b86058c4ae69267, type: 3}
       propertyPath: m_LocalPosition.x
